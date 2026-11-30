@@ -1,0 +1,1 @@
+Coloca aquí las fotos de tus remeras (por ejemplo: remera1.jpg, remera2.png) y actualiza la propiedad 'imagen' en app.js (ej: 'img/remera1.jpg').
