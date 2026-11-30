@@ -2,7 +2,7 @@
 // INTERRUPTOR DE PROMOCIÓN (2 REMERAS X $20.000)
 // Cambia entre "ON DESC" (activa el 2 x $20.000) y "OFF DESC" (solo $15.000 c/u)
 // =========================================================================
-const MODO_PROMO = "OFF DESC";
+const MODO_PROMO = "ON DESC";
 
 const PROMO_ACTIVA = MODO_PROMO.trim().toUpperCase() === "ON DESC";
 const PRECIO_UNITARIO = 15000;
